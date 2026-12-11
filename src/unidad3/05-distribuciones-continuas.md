@@ -6,7 +6,7 @@ La Figura 3.4 muestra cómo cambia la forma de cuatro de estas familias con sus 
 
 <figure class="figura">
 <img src="../img/unidad3/familias-continuas.svg" alt="Cuatro paneles de densidades. Normal: dos curvas centradas en 0 con sigma 1 y 2, y una centrada en 2 con sigma 0.7. Exponencial con lambda 0.5, 1 y 2: decrecientes desde lambda. Gamma con beta = 1 y alfa 1, 2, 4 y 8: de decreciente a campana asimétrica que se desplaza a la derecha. Beta: en forma de U para alfa = beta = 0.5, simétrica para alfa = beta = 2 y asimétrica hacia un lado u otro para (2, 5) y (5, 2)." width="760">
-<figcaption><strong>Figura 3.4.</strong> Densidades de las familias normal, exponencial, gamma y beta para varios valores de sus parámetros. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+<figcaption><strong>Figura 3.4.</strong> Densidades de las familias normal, exponencial, gamma y beta para varios valores de sus parámetros. La beta con \(\alpha = \beta = 0.5\) crece sin cota cerca de 0 y de 1, por eso el panel la corta arriba. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
 </figure>
 
 ---

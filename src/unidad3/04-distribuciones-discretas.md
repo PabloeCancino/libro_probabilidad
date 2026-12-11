@@ -6,7 +6,7 @@ La Figura 3.3 muestra cómo cambia la forma de cuatro de estas familias con sus 
 
 <figure class="figura">
 <img src="../img/unidad3/familias-discretas.svg" alt="Cuatro paneles de funciones de masa. Binomial con n = 10 y p de 0.2, 0.5 y 0.8: la masa se desplaza de izquierda a derecha. Geométrica con p de 0.2, 0.5 y 0.8: decreciente desde 1, más rápido para p grande. Poisson con lambda 1, 4 y 9: el centro y la dispersión crecen con lambda. Hipergeométrica con N = 20, n = 8 y K de 4, 10 y 16: concentrada alrededor de 8K/20." width="760">
-<figcaption><strong>Figura 3.3.</strong> Funciones de masa de las familias binomial, geométrica, de Poisson e hipergeométrica para varios valores de sus parámetros. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+<figcaption><strong>Figura 3.3.</strong> Funciones de masa de las familias binomial, geométrica, de Poisson e hipergeométrica para varios valores de sus parámetros. La geométrica se muestra hasta \(x = 20\); con \(p = 0.2\) queda fuera alrededor de 1 % de la probabilidad. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
 </figure>
 
 ---
