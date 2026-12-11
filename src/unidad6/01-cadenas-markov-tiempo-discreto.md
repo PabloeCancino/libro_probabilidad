@@ -141,16 +141,28 @@ A largo plazo, el 66.67% de los días serán soleados y el 33.33% serán lluvios
 La Figura 6.1 representa la cadena como un grafo: cada flecha lleva la probabilidad de transición de un día al siguiente. De Soleado se sale con probabilidad 0.2 y de Lluvioso con 0.4, el doble; por eso, a la larga, la cadena pasa el doble de días en Soleado.
 
 <figure class="figura">
-
-```mermaid
-flowchart LR
-  accTitle: Cadena de Markov del clima
-  accDescr: Soleado permanece soleado con 0.8 y pasa a lluvioso con 0.2. Lluvioso pasa a soleado con 0.4 y permanece lluvioso con 0.6.
-  S(("Soleado")) -->|"0.2"| L(("Lluvioso"))
-  L -->|"0.4"| S
-  S -->|"0.8"| S
-  L -->|"0.6"| L
-```
-
+<svg viewBox="0 0 520 200" width="520" role="img" aria-labelledby="clima-titulo clima-desc" xmlns="http://www.w3.org/2000/svg" style="color: var(--fg); font-family: inherit;">
+<title id="clima-titulo">Cadena de Markov del clima</title>
+<desc id="clima-desc">Dos estados, Soleado a la izquierda y Lluvioso a la derecha. Soleado permanece soleado con 0.8, con un bucle a su izquierda, y pasa a Lluvioso con 0.2 por el arco superior. Lluvioso vuelve a Soleado con 0.4 por el arco inferior y permanece lluvioso con 0.6, con un bucle a su derecha.</desc>
+<defs><marker id="clima-flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<circle cx="170" cy="100" r="48" fill="currentColor" fill-opacity="0.06"/>
+<circle cx="350" cy="100" r="48" fill="currentColor" fill-opacity="0.06"/>
+<path d="M207,70 Q260,22 313,70" marker-end="url(#clima-flecha)"/>
+<path d="M313,130 Q260,178 207,130" marker-end="url(#clima-flecha)"/>
+<path d="M128,77 C62,36 62,164 128,123" marker-end="url(#clima-flecha)"/>
+<path d="M392,77 C458,36 458,164 392,123" marker-end="url(#clima-flecha)"/>
+</g>
+<g fill="currentColor" font-size="16" text-anchor="middle">
+<text x="170" y="105">Soleado</text>
+<text x="350" y="105">Lluvioso</text>
+</g>
+<g fill="currentColor" font-size="15">
+<text x="260" y="38" text-anchor="middle">0.2</text>
+<text x="260" y="174" text-anchor="middle">0.4</text>
+<text x="66" y="105" text-anchor="end">0.8</text>
+<text x="454" y="105" text-anchor="start">0.6</text>
+</g>
+</svg>
 <figcaption><strong>Figura 6.1.</strong> Diagrama de transición del modelo climatológico, con la matriz \(\mathbf{P}\) de esta sección.</figcaption>
 </figure>

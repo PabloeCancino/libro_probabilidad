@@ -18,7 +18,7 @@ for f in u*.py; do python "$f"; done
 | `u3_distribuciones.py` | 3.1 masa y distribución acumulada de Bin(3, 1/2) (3.2.5), 3.2 convolución de uniformes (3.3.6), 3.3 familias discretas (3.4), 3.4 familias continuas (3.5) |
 | `u4_u5_u6.py` | 4.1 correlaciones (4.2.4), 5.1 cota de Chebyshev (5.1.2), 5.3 ley de los grandes números (5.3.5), 5.4 teorema del límite central (5.4.5), 6.2 transformada inversa (6.2.1), 6.3 aceptación y rechazo (6.2.2) |
 
-Las Figuras 2.1 (árbol del ejemplo 2.4), 5.2 (jerarquía de convergencias) y 6.1 (cadena del clima) no tienen script: están escritas en Mermaid dentro del Markdown. `theme/mermaid-init.js` carga `src/js/mermaid.min.js` (Mermaid 11.17.2, licencia MIT) solo en las páginas que tienen diagramas.
+Las Figuras 2.1 (árbol del ejemplo 2.4) y 5.2 (jerarquía de convergencias) no tienen script: están escritas en Mermaid dentro del Markdown. La Figura 6.1 (cadena del clima) es un SVG escrito a mano dentro del Markdown, con `currentColor` para que se lea en todos los temas; se dibujó así para fijar los bucles a los lados de cada estado, algo que Mermaid no permite. `theme/mermaid-init.js` carga `src/js/mermaid.min.js` (Mermaid 11.17.2, licencia MIT) solo en las páginas que tienen diagramas.
 
 ## Convenciones
 
