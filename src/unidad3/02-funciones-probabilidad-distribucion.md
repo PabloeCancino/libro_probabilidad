@@ -158,6 +158,13 @@ Por continuidad de la probabilidad:
 - \\(\mathbb{P}(a < X < b) = F\_X(b^-) - F\_X(a) = F\_X(b) - F\_X(a) - \mathbb{P}(X = b)\\).
 - \\(\mathbb{P}(X > a) = 1 - F\_X(a)\\).
 
+La Figura 3.1 muestra estas propiedades para el número \\(X\\) de águilas en tres lanzamientos de una moneda equilibrada. La función de distribución es escalonada y continua por la derecha (punto lleno), con un límite por la izquierda distinto en cada átomo (punto vacío); la altura de cada salto es la masa del punto, como afirma la proposición 3.11. El panel derecho anticipa la definición 3.12: el primer \\(x\\) en que \\(F\_X(x) \ge 1/2\\) es \\(x = 1\\), que es la mediana.
+
+<figure class="figura">
+<img src="../img/unidad3/masa-acumulada.svg" alt="Izquierda: función de masa de la binomial con n = 3 y p = 1/2, con barras de altura 1/8, 3/8, 3/8 y 1/8 en 0, 1, 2 y 3. Derecha: su función de distribución, una escalera con valores 0, 1/8, 1/2, 7/8 y 1; en cada salto el punto lleno está arriba y el vacío abajo. Se señalan el salto de 3/8 en x = 1 y la línea horizontal en 1/2, que la escalera alcanza en x = 1." width="760">
+<figcaption><strong>Figura 3.1.</strong> Función de masa y función de distribución de \(X \sim \mathrm{Bin}(3, 1/2)\). Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 3.2.6 Cuantiles y función cuantil (Inversa generalizada)

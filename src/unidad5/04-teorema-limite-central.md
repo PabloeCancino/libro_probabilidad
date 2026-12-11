@@ -161,3 +161,10 @@ def demostrar_tlc(distribucion='exponencial', tamanios_n=[1, 2, 5, 30, 100], n_s
 
 # demostrar_tlc('exponencial')
 ```
+
+La Figura 5.4 es la salida de `demostrar_tlc('exponencial')`, con la semilla 42 porque la función no fija ninguna. Con \\(n = 1\\) el histograma conserva la asimetría de la exponencial; con \\(n = 30\\) y \\(n = 100\\) ya casi coincide con la densidad normal estándar.
+
+<figure class="figura">
+<img src="../img/unidad5/tlc-exponencial.svg" alt="Cinco histogramas de la media estandarizada de muestras exponenciales para n = 1, 2, 5, 30 y 100, cada uno con la densidad normal estándar encima. Con n = 1 el histograma tiene un pico alto a la izquierda y una cola larga a la derecha; la asimetría disminuye con n, y con n = 100 el histograma casi coincide con la curva." width="860">
+<figcaption><strong>Figura 5.4.</strong> Distribución simulada de \(Z_n = (\overline{X}_n - 1)\sqrt{n}\) para una población \(\mathrm{Exp}(1)\), con 50 000 muestras por panel (semilla 42). Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>

@@ -168,3 +168,10 @@ La PDF conjunta es \\(f\_{U,V}(u, v) = f\_{X,Y}(u - v, v)\\). Integrando respect
 \\[
 f\_{X+Y}(u) = (f\_X * f\_Y)(u) = \int\_{-\infty}^\infty f\_X(u - v) f\_Y(v) \\, dv = \int\_{-\infty}^\infty f\_X(x) f\_Y(u - x) \\, dx.
 \\]
+
+La Figura 3.2 ilustra la fórmula con \\(X\\) e \\(Y\\) uniformes en \\((0, 1)\\). Para cada \\(u\\), el integrando es el producto de \\(f\_Y(v)\\) por la densidad de \\(X\\) reflejada y trasladada, y su integral es la longitud del traslape; así \\(f\_{X+Y}\\) es la densidad triangular en \\((0, 2)\\). Al sumar más uniformes, la densidad se suaviza y toma forma de campana, el fenómeno que precisa el Teorema del Límite Central (sección 5.4).
+
+<figure class="figura">
+<img src="../img/unidad3/convolucion-uniformes.svg" alt="Izquierda: la densidad uniforme de Y en (0, 1) y la de X reflejada y trasladada a u = 0.7, que ocupa (−0.3, 0.7); su traslape, sombreado, mide 0.7, que es el valor de la densidad de la suma en 0.7. Derecha: densidades de la suma de 1, 2, 3 y 4 uniformes: rectángulo, triángulo y dos curvas en forma de campana cada vez más anchas." width="760">
+<figcaption><strong>Figura 3.2.</strong> Convolución de densidades uniformes. Izquierda: el integrando del teorema 3.20 en \(u = 0.7\). Derecha: densidad de la suma de \(n\) uniformes independientes en \((0, 1)\). Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+</figure>

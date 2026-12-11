@@ -123,3 +123,22 @@ Multiplicando las probabilidades condicionales:
 \\]
 
 (Nótese que por combinatoria directa mediante Laplace: \\(\frac{\binom{5}{3}}{\binom{8}{3}} = \frac{10}{56} = \frac{5}{28}\\), verificando la consistencia del modelo).
+
+La Figura 2.1 presenta el ejemplo como diagrama de árbol. Cada rama lleva la probabilidad condicional de su paso, y la probabilidad de una trayectoria completa es el producto de las ramas que la forman. Solo se desarrolló la trayectoria del cálculo anterior; las demás se completan con el mismo razonamiento.
+
+<figure class="figura">
+
+```mermaid
+flowchart LR
+  accTitle: Árbol de la extracción sin reemplazo del ejemplo 2.4
+  accDescr: Desde el inicio, roja con 5/8 o verde con 3/8. Tras una roja, roja con 4/7 o verde con 3/7. Tras dos rojas, roja con 3/6, que completa la trayectoria de probabilidad 5/28, o verde con 3/6.
+  I(( )) -->|"5/8"| R1["R₁"]
+  I -->|"3/8"| V1["V₁"]
+  R1 -->|"4/7"| R2["R₂"]
+  R1 -->|"3/7"| V2["V₂"]
+  R2 -->|"3/6"| R3["R₃<br/><small>5/8 · 4/7 · 3/6 = 5/28</small>"]
+  R2 -->|"3/6"| V3["V₃"]
+```
+
+<figcaption><strong>Figura 2.1.</strong> Diagrama de árbol del ejemplo 2.4 (5 rojas y 3 verdes, tres extracciones sin reemplazo).</figcaption>
+</figure>

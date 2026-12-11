@@ -73,6 +73,13 @@ Aplicando la desigualdad de Márkov (Teorema 5.1) a la variable \\(Y\\) con el v
 
 *(Nótese que esta cota es válida para **cualquier** distribución con varianza finita, por muy asimétrica o extraña que sea).*
 
+La Figura 5.1 compara la cota con la probabilidad exacta en tres distribuciones. La cota se cumple en las tres y es holgada: para \\(k = 2\\) garantiza a lo más 0.25, mientras que la normal da 0.046, la exponencial 0.050 y la uniforme 0. Ese es el precio de que valga para cualquier distribución con varianza finita.
+
+<figure class="figura">
+<img src="../img/unidad5/chebyshev.svg" alt="Probabilidad de alejarse de la media al menos k desviaciones estándar, para k de 1 a 5. La cota de Chebyshev, 1/k al cuadrado, es una curva discontinua por encima de todas; la normal, la exponencial y la uniforme quedan muy por debajo, y la uniforme vale 0 a partir de raíz de 3. Se marcan los valores de la cota 0.250 en k = 2 y 0.111 en k = 3." width="620">
+<figcaption><strong>Figura 5.1.</strong> Cota de Chebyshev frente a \(\mathbb{P}(|X - \mu| \ge k\sigma)\) exacta para una normal, una exponencial y una uniforme. Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 5.1.3 Desigualdad de Cantelli (Chebyshev unilateral)

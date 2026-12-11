@@ -2,6 +2,13 @@
 
 Presentamos el tratamiento matemático formal de las familias de distribuciones de probabilidad discretas estándar, deduciendo para cada una de ellas su soporte, función de masa (PMF), parámetros, media, varianza e interpretación estocástica.
 
+La Figura 3.3 muestra cómo cambia la forma de cuatro de estas familias con sus parámetros.
+
+<figure class="figura">
+<img src="../img/unidad3/familias-discretas.svg" alt="Cuatro paneles de funciones de masa. Binomial con n = 10 y p de 0.2, 0.5 y 0.8: la masa se desplaza de izquierda a derecha. Geométrica con p de 0.2, 0.5 y 0.8: decreciente desde 1, más rápido para p grande. Poisson con lambda 1, 4 y 9: el centro y la dispersión crecen con lambda. Hipergeométrica con N = 20, n = 8 y K de 4, 10 y 16: concentrada alrededor de 8K/20." width="760">
+<figcaption><strong>Figura 3.3.</strong> Funciones de masa de las familias binomial, geométrica, de Poisson e hipergeométrica para varios valores de sus parámetros. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 3.4.1 Distribución Uniforme Discreta

@@ -146,3 +146,10 @@ def simular_ley_grandes_numeros(n_ensayos=10_000, n_trayectorias=5):
 
 # simular_ley_grandes_numeros()
 ```
+
+La Figura 5.3 es el resultado de ejecutar la función con la semilla que ella misma fija, con el eje horizontal en escala logarítmica para que se aprecien las primeras observaciones. Las cinco trayectorias oscilan mucho al principio y terminan pegadas a \\(\mu = 2\\).
+
+<figure class="figura">
+<img src="../img/unidad5/ley-grandes-numeros.svg" alt="Cinco trayectorias de la media muestral de observaciones exponenciales de media 2, de n = 1 a n = 10 000 en escala logarítmica. Al principio van de 0.4 a 3.5; después de unas mil observaciones todas quedan muy cerca de la línea discontinua en 2." width="660">
+<figcaption><strong>Figura 5.3.</strong> Cinco trayectorias de \(\overline{X}_n\) con \(X_i\) exponenciales de media 2 (semilla 42, como en el código). Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>

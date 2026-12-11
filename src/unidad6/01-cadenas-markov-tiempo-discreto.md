@@ -137,3 +137,20 @@ Sustituyendo en \\(\pi\_1 + \pi\_2 = 1\\):
 \\]
 
 A largo plazo, el 66.67% de los días serán soleados y el 33.33% serán lluviosos, independientemente del clima en el día inicial.
+
+La Figura 6.1 representa la cadena como un grafo: cada flecha lleva la probabilidad de transición de un día al siguiente. De Soleado se sale con probabilidad 0.2 y de Lluvioso con 0.4, el doble; por eso, a la larga, la cadena pasa el doble de días en Soleado.
+
+<figure class="figura">
+
+```mermaid
+flowchart LR
+  accTitle: Cadena de Markov del clima
+  accDescr: Soleado permanece soleado con 0.8 y pasa a lluvioso con 0.2. Lluvioso pasa a soleado con 0.4 y permanece lluvioso con 0.6.
+  S(("Soleado")) -->|"0.2"| L(("Lluvioso"))
+  L -->|"0.4"| S
+  S -->|"0.8"| S
+  L -->|"0.6"| L
+```
+
+<figcaption><strong>Figura 6.1.</strong> Diagrama de transición del modelo climatológico, con la matriz \(\mathbf{P}\) de esta sección.</figcaption>
+</figure>
