@@ -166,6 +166,13 @@ lo que concluye la desigualdad de Cauchy-Schwarz. \\(\blacksquare\\)
    - \\(\rho(X, Y) = -1 \iff Y = aX + b\\) con \\(a < 0\\) casi seguramente (relación lineal decreciente perfecta).
 3. **Invarianza de escala:** \\(\rho(aX + b, \ cY + d) = \text{signo}(ac) \cdot \rho(X, Y)\\).
 
+La Figura 4.1 muestra nubes de 200 puntos simulados de pares normales con distintos valores de \\(\rho\\). En el último panel \\(Y\\) depende casi por completo de \\(X\\) y, sin embargo, \\(\rho = 0\\), porque \\(\text{Cov}(X, X^2) = \mathbb{E}[X^3] = 0\\) cuando \\(X\\) es simétrica alrededor de cero: el coeficiente solo mide la parte lineal de la dependencia.
+
+<figure class="figura">
+<img src="../img/unidad4/correlaciones.svg" alt="Cinco nubes de 200 puntos. Con rho = −0.9 los puntos forman una franja estrecha que baja; con rho = 0 una nube redonda; con rho = 0.5 una nube alargada que sube; con rho = 0.9 una franja estrecha que sube. La quinta, en naranja, forma una parábola: Y = X al cuadrado más ruido, con rho = 0." width="860">
+<figcaption><strong>Figura 4.1.</strong> Pares normales simulados con \(\rho = -0.9, 0, 0.5, 0.9\) y, en el último panel, \(Y = X^2 - 4/3 + \varepsilon\) con \(X \sim \mathcal{U}(-2, 2)\), cuya correlación es cero (semilla 42). Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 4.2.5 Momentos de orden superior: Asimetría y Curtosis

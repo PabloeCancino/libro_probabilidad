@@ -62,6 +62,13 @@ Por la fórmula de probabilidad geométrica:
 \mathbb{P}(A) = \frac{\text{Área}(A)}{\text{Área}(\Omega)} = \frac{1\\,575}{3\\,600} = \frac{7}{16} = 0.4375 \quad (43.75\\%).
 \\]
 
+La Figura 1.2 muestra la región favorable: es la banda alrededor de la diagonal \\(y = x\\), y los dos triángulos que quedan fuera forman el evento complementario.
+
+<figure class="figura">
+<img src="../img/unidad1/problema-encuentro.svg" alt="Cuadrado de 60 por 60 minutos con la llegada de la primera persona en el eje horizontal y la de la segunda en el vertical. Una banda sombreada alrededor de la diagonal, entre las rectas y = x − 15 y y = x + 15, tiene área 1575; los triángulos de las esquinas superior izquierda e inferior derecha son los casos en que no se encuentran." width="440">
+<figcaption><strong>Figura 1.2.</strong> El problema del encuentro (ejemplo 1.32). La banda sombreada es el evento \(|x - y| \le 15\); su área es 7/16 del área del cuadrado. Generada con <code>graficas/u1_geometria.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 1.4.3 El problema clásico de la aguja de Buffon
@@ -104,6 +111,13 @@ Aplicando la definición de probabilidad geométrica:
 \mathbb{P}(\text{Cruce}) = \frac{\text{Área}(A)}{\text{Área}(\Omega)} = \frac{L/2}{\pi D / 4} = \frac{2L}{\pi D}. \quad \blacksquare
 \\]
 
+La Figura 1.3 acompaña la demostración: a la izquierda, las dos variables que fijan la posición de la aguja; a la derecha, el espacio muestral \\(\Omega\\) y la región de cruce bajo la curva \\(x = \frac{L}{2}\sin\theta\\).
+
+<figure class="figura">
+<img src="../img/unidad1/aguja-buffon.svg" alt="Izquierda: tres líneas paralelas separadas por D y dos agujas; en una se marcan la distancia x de su centro a la línea más cercana y el ángulo theta con la dirección de las líneas; esa aguja no cruza y la otra sí. Derecha: el rectángulo de theta entre 0 y pi medios por x entre 0 y D medios, con la región bajo la curva x = (L/2) sen theta sombreada; su área es L/2." width="760">
+<figcaption><strong>Figura 1.3.</strong> La aguja de Buffon. Izquierda: posición de la aguja dada por \(x\) y \(\theta\). Derecha: espacio muestral de área \(\pi D/4\) y región de cruce de área \(L/2\). Generada con <code>graficas/u1_geometria.py</code>.</figcaption>
+</figure>
+
 **Estimación de π vía Monte Carlo:** Si se arroja la aguja \\(N\\) veces y se observan \\(N\_{\text{cruces}}\\) cruces, la frecuencia relativa converge a la probabilidad teórica:
 
 \\[
@@ -140,6 +154,13 @@ Bertrand propuso tres métodos aparentemente legítimos que conducen a tres resp
    \\[
    \mathbb{P}\_3 = \frac{\pi (R/2)^2}{\pi R^2} = \frac{1}{4}.
    \\]
+
+La Figura 1.4 pone los tres métodos uno junto a otro. En cada círculo está inscrito el triángulo equilátero y se marca en color lo que el método declara favorable: un arco, un segmento del radio o un disco interior.
+
+<figure class="figura">
+<img src="../img/unidad1/paradoja-bertrand.svg" alt="Tres círculos con el triángulo equilátero inscrito. Primero: desde el vértice A salen cuerdas cuyo otro extremo cae en el arco opuesto de 120 grados, marcado en naranja; probabilidad 1/3. Segundo: un radio vertical con su mitad interior marcada y tres cuerdas perpendiculares a él cuyos puntos medios están en esa mitad; probabilidad 1/2. Tercero: un disco de radio R/2 sombreado y tres cuerdas cuyos puntos medios caen dentro; probabilidad 1/4." width="780">
+<figcaption><strong>Figura 1.4.</strong> Las tres respuestas de Bertrand. Cada método elige la cuerda con una medida distinta y marca como favorable una región distinta. Generada con <code>graficas/u1_geometria.py</code>.</figcaption>
+</figure>
 
 ### Resolución matemática de la paradoja
 

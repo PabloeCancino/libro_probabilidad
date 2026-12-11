@@ -2,6 +2,13 @@
 
 Presentamos el catálogo formal y analítico de las familias continuas estándar, deduciendo para cada modelo su soporte, función de densidad (PDF), función de distribución acumulada (CDF), parámetros, media, varianza e interrelaciones teóricas.
 
+La Figura 3.4 muestra cómo cambia la forma de cuatro de estas familias con sus parámetros.
+
+<figure class="figura">
+<img src="../img/unidad3/familias-continuas.svg" alt="Cuatro paneles de densidades. Normal: dos curvas centradas en 0 con sigma 1 y 2, y una centrada en 2 con sigma 0.7. Exponencial con lambda 0.5, 1 y 2: decrecientes desde lambda. Gamma con beta = 1 y alfa 1, 2, 4 y 8: de decreciente a campana asimétrica que se desplaza a la derecha. Beta: en forma de U para alfa = beta = 0.5, simétrica para alfa = beta = 2 y asimétrica hacia un lado u otro para (2, 5) y (5, 2)." width="760">
+<figcaption><strong>Figura 3.4.</strong> Densidades de las familias normal, exponencial, gamma y beta para varios valores de sus parámetros. Generada con <code>graficas/u3_distribuciones.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 3.5.1 Distribución Uniforme Continua

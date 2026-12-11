@@ -47,6 +47,13 @@ Dado que si \\(U \sim \mathcal{U}(0, 1)\\), entonces \\(1 - U \sim \mathcal{U}(0
 X = -\frac{1}{\lambda} \ln(U).
 \\]
 
+La Figura 6.2 muestra el método con \\(\lambda = 1\\). Cada número uniforme \\(u\\) se lleva horizontalmente hasta la gráfica de \\(F\\) y de ahí al eje, donde se lee \\(x = F^{-1}(u)\\). A la derecha, 5000 valores generados así reproducen la densidad exponencial.
+
+<figure class="figura">
+<img src="../img/unidad6/transformada-inversa.svg" alt="Izquierda: la función de distribución 1 menos e a la menos x; flechas desde u = 0.2, 0.5 y 0.85 en el eje vertical hasta la curva y bajan al eje horizontal en 0.22, 0.69 y 1.90. Derecha: histograma de 5000 valores generados, con la densidad exponencial encima." width="760">
+<figcaption><strong>Figura 6.2.</strong> Método de la transformada inversa para \(\mathrm{Exp}(1)\): \(x = -\ln(1 - u)\). El histograma usa 5000 uniformes simulados (semilla 42). Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>
+
 ---
 
 ## 6.2.2 El método de Aceptación y Rechazo (von Neumann)
@@ -65,6 +72,13 @@ f(x) \le c \cdot g(x), \quad \forall x \in \mathbb{R}.
 3. Si \\(U \le \frac{f(Y)}{c \cdot g(Y)}\\), **aceptar** \\(X = Y\\). En caso contrario, **rechazar** \\(Y\\) y volver al paso 1.
 
 **Teorema 6.8.** *La variable aceptada \\(X\\) tiene exactamente la densidad \\(f(x)\\), y el número de intentos hasta la primera aceptación sigue una distribución geométrica con probabilidad de éxito \\(p = 1/c\\).*
+
+La Figura 6.3 aplica el algoritmo a la densidad \\(\mathrm{Beta}(2, 5)\\), que no tiene inversa explícita, con propuesta uniforme en \\((0, 1)\\) y \\(c = f(0.2) \approx 2.458\\), el máximo de \\(f\\). Cada candidato es un punto \\((Y, U c\,g(Y))\\) del rectángulo, y se aceptan los que caen bajo la gráfica de \\(f\\). La proporción aceptada, 0.411 en esta simulación, se acerca a \\(1/c \approx 0.407\\), como afirma el teorema.
+
+<figure class="figura">
+<img src="../img/unidad6/aceptacion-rechazo.svg" alt="Rectángulo de base 0 a 1 y altura 2.458 lleno de 2000 puntos. La densidad Beta(2, 5) es una curva con máximo 2.458 en x = 0.2. Los puntos bajo la curva, en azul, son aceptados; los que quedan arriba, en gris, son rechazados. Se aceptó una proporción de 0.411, frente al valor teórico 0.407." width="640">
+<figcaption><strong>Figura 6.3.</strong> Aceptación y rechazo para \(\mathrm{Beta}(2, 5)\) con propuesta \(\mathcal{U}(0, 1)\): 2000 candidatos simulados (semilla 42). Generada con <code>graficas/u4_u5_u6.py</code>.</figcaption>
+</figure>
 
 ---
 

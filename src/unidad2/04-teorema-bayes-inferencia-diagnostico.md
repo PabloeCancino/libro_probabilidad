@@ -119,6 +119,13 @@ Aplicando el Teorema de Bayes:
 > - Hay 99\,900 sanos; el 5% de ellos da falso positivo: \\(99\\,900 \times 0.05 = 4\\,995\\) falsos positivos.
 > - Total de positivos: \\(99 + 4\\,995 = 5\\,094\\). De ellos, solo 99 están realmente enfermos: \\(\frac{99}{5\\,094} \approx 1.94\\%\\).
 
+La Figura 2.2 hace el mismo conteo con 1000 personas. Con una prevalencia de 1 por mil hay, en números redondos, una persona enferma, a la que la prueba detecta, y 50 personas sanas con un falso positivo. De los 51 positivos, solo uno corresponde a un enfermo.
+
+<figure class="figura">
+<img src="../img/unidad2/rejilla-cribado.svg" alt="Rejilla de 1000 puntos en 20 filas de 50. Un punto naranja es la persona enferma con prueba positiva; 50 puntos azules son personas sanas con prueba positiva; los 949 puntos grises restantes tienen prueba negativa." width="760">
+<figcaption><strong>Figura 2.2.</strong> El ejemplo 2.18 en frecuencias naturales: 1000 personas con prevalencia 0.001, sensibilidad 0.99 y especificidad 0.95, con los conteos redondeados (49.95 falsos positivos se cuentan como 50). Generada con <code>graficas/u2_bayes.py</code>.</figcaption>
+</figure>
+
 ### 2. La falacia del fiscal (Prosecutor's Fallacy)
 
 Consiste en confundir la probabilidad condicional de la evidencia dada la inocencia con la probabilidad de inocencia dada la evidencia:
@@ -154,3 +161,10 @@ for sp in especificidades:
     vpp_ejemplo = calcular_vpp(0.001, sens, sp)
     print(f"Prevalencia = 0.1%, Sens = 99%, Espec = {sp*100:.1f}% -> VPP = {vpp_ejemplo*100:.2f}%")
 ```
+
+La Figura 2.3 grafica la función `calcular_vpp` sobre la malla de prevalencias del código, para las cuatro especificidades. Las curvas muestran que el valor predictivo positivo depende sobre todo de la prevalencia: con especificidad del 95 % no llega a 0.5 hasta que la enfermedad afecta a cerca del 5 % de la población.
+
+<figure class="figura">
+<img src="../img/unidad2/vpp-prevalencia.svg" alt="Cuatro curvas crecientes del valor predictivo positivo contra la prevalencia, en escala logarítmica de 0.01 % a 50 %, para especificidades de 90, 95, 99 y 99.9 %. Las curvas se desplazan a la izquierda al aumentar la especificidad. Un punto marca el ejemplo 2.18: prevalencia 0.1 % y VPP de 1.94 %." width="640">
+<figcaption><strong>Figura 2.3.</strong> Valor predictivo positivo en función de la prevalencia, con sensibilidad de 99 %. Generada con <code>graficas/u2_bayes.py</code>.</figcaption>
+</figure>

@@ -67,12 +67,20 @@ para todo punto \\(x \in \mathbb{R}\\) donde la función de distribución límit
 
 **Teorema 5.11 (Jerarquía de convergencias estocásticas).**
 
-```text
-           X_n ──c.s.──> X
-                │
-                ▼
-X_n ──L^p──> X ───> X_n ──P──> X ───> X_n ──d──> X
+<figure class="figura">
+
+```mermaid
+flowchart LR
+  accTitle: Jerarquía de los modos de convergencia
+  accDescr: La convergencia casi segura y la convergencia en media de orden p implican la convergencia en probabilidad, que implica la convergencia en distribución. La convergencia en distribución implica la convergencia en probabilidad cuando el límite es una constante.
+  CS["Casi segura"] --> P["En probabilidad"]
+  LP["En media Lᵖ"] --> P
+  P --> D["En distribución"]
+  D -. "si el límite es constante<br/>(teorema 5.12)" .-> P
 ```
+
+<figcaption><strong>Figura 5.2.</strong> Jerarquía del teorema 5.11. Las flechas continuas son implicaciones generales; la discontinua solo vale cuando el límite es constante. Ninguna implicación continua se invierte en general (sección 5.2.3).</figcaption>
+</figure>
 
 *Demostraciones formales de las implicaciones principales:*
 

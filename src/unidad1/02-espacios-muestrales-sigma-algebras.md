@@ -33,6 +33,13 @@ Sean \\(A, B \subseteq \Omega\\) dos eventos:
 - **Eventos mutuamente excluyentes (disjuntos):** \\(A \cap B = \emptyset\\). No pueden ocurrir simultáneamente.
 - **Inclusión (implicación):** \\(A \subseteq B\\). La ocurrencia de \\(A\\) garantiza necesariamente la ocurrencia de \\(B\\).
 
+La Figura 1.1 representa estas operaciones con diagramas de Venn: el rectángulo es \\(\Omega\\) y la región sombreada es el evento que resulta de cada operación.
+
+<figure class="figura">
+<img src="../img/unidad1/operaciones-eventos.svg" alt="Seis diagramas de Venn con dos círculos A y B dentro de un rectángulo Omega. Sombreados: la unión de los dos círculos; la intersección, solo la lente común; el complemento de A, todo el rectángulo salvo el círculo A; A menos B, la parte de A fuera de B; la diferencia simétrica, las dos partes no comunes; y dos círculos separados para eventos disjuntos." width="720">
+<figcaption><strong>Figura 1.1.</strong> Operaciones con eventos. La región sombreada es el resultado de cada operación; en el último panel, los eventos no tienen puntos en común. Generada con <code>graficas/u1_geometria.py</code>.</figcaption>
+</figure>
+
 **Leyes de De Morgan:** Para cualquier familia arbitraria (finita, numerable o no numerable) de eventos \\((A\_i)\_{i \in I}\\):
 
 \\[
