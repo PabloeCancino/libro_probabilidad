@@ -91,7 +91,7 @@ fig, ejes = plt.subplots(2, 2, figsize=(9.2, 6.0))
 paneles = [
     ("Binomial(n = 10, p)", [(f"p = {q}", stats.binom(10, q)) for q in (0.2, 0.5, 0.8)], 11),
     ("Geométrica(p), ensayos hasta el primer éxito",
-     [(f"p = {q}", stats.geom(q)) for q in (0.2, 0.5, 0.8)], 11),
+     [(f"p = {q}", stats.geom(q)) for q in (0.2, 0.5, 0.8)], 21),  # con p = 0.2, P(X > 20) ≈ 1 %
     ("Poisson(λ)", [(f"λ = {lam}", stats.poisson(lam)) for lam in (1, 4, 9)], 18),
     ("Hipergeométrica (N = 20, n = 8, K éxitos)",
      [(f"K = {K}", stats.hypergeom(20, K, 8)) for K in (4, 10, 16)], 9),
@@ -135,4 +135,5 @@ for ax, (titulo, xs, dists, ylim) in zip(ejes.ravel(), paneles):
 for ax in ejes[:, 0]:
     ax.set_ylabel("f(x)")
 fig.subplots_adjust(wspace=0.22, hspace=0.42)
+# La Beta(0.5, 0.5) crece sin cota cerca de 0 y de 1; el pie de la Figura 3.4 avisa que el panel la corta.
 guardar(fig, 3, "familias-continuas")
